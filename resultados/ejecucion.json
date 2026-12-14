@@ -1,0 +1,668 @@
+{
+  "fecha": "2026-12-14 20:46",
+  "facturas": 20,
+  "campos_correctos": 140,
+  "campos_totales": 140,
+  "estados_correctos": 20,
+  "emails": 4,
+  "a_revision": 1,
+  "tokens": 59355,
+  "segundos": 17.0,
+  "filas": [
+    {
+      "factura": {
+        "numero": "F-2026-0001",
+        "cliente": "Construcciones Alba S.A.",
+        "id_fiscal_cliente": "A11111111",
+        "fecha_emision": "2026-11-04",
+        "vencimiento": "2026-12-04",
+        "base": 4200.0,
+        "iva": 882.0,
+        "total": 5082.0,
+        "idioma": "es",
+        "dudas": "",
+        "observaciones": "",
+        "_dudas": "",
+        "archivo": "F-2026-0001.pdf"
+      },
+      "estado": "pagada",
+      "cobrado": 5082.0,
+      "movimientos": [
+        {
+          "fecha": "2026-12-02",
+          "ordenante": "CONSTRUCCIONES ALBA S.A.",
+          "concepto": "PAGO FRA F-2026-0001",
+          "importe": 5082.0,
+          "usado": true
+        }
+      ],
+      "motivo": "",
+      "email": null,
+      "esperado": "pagada",
+      "acierto": true,
+      "errores_extraccion": []
+    },
+    {
+      "factura": {
+        "numero": "F-2026-0002",
+        "cliente": "Hidráulica del Ebro S.L.",
+        "id_fiscal_cliente": "B22222222",
+        "fecha_emision": "2026-11-09",
+        "vencimiento": "2026-12-09",
+        "base": 1850.5,
+        "iva": 388.6,
+        "total": 2239.1,
+        "idioma": "es",
+        "dudas": "",
+        "observaciones": "",
+        "_dudas": "",
+        "archivo": "F-2026-0002.pdf"
+      },
+      "estado": "pagada",
+      "cobrado": 2239.1,
+      "movimientos": [
+        {
+          "fecha": "2026-12-07",
+          "ordenante": "HIDRÁULICA DEL EBRO S.L.",
+          "concepto": "PAGO FRA F-2026-0002",
+          "importe": 2239.1,
+          "usado": true
+        }
+      ],
+      "motivo": "",
+      "email": null,
+      "esperado": "pagada",
+      "acierto": true,
+      "errores_extraccion": []
+    },
+    {
+      "factura": {
+        "numero": "F-2026-0003",
+        "cliente": "Kessler Maschinenbau GmbH",
+        "id_fiscal_cliente": "DE111111111",
+        "fecha_emision": "2026-10-25",
+        "vencimiento": "2026-11-24",
+        "base": 9600.0,
+        "iva": 0.0,
+        "total": 9600.0,
+        "idioma": "de",
+        "dudas": "",
+        "observaciones": "Factura con IVA 0 % por inversión del sujeto pasivo (Reverse Charge, art. 196 Directiva IVA) a cliente alemán con NIF-IVA intracomunitario. Conviene verificar el NIF-IVA del cliente en VIES y declarar la operación en el modelo 349. La factura incluye partes de repuesto junto con el mantenimiento: si las piezas se facturan como entrega de bienes con transporte a Alemania, la exención aplicable sería la de entrega intracomunitaria (art. 25 LIVA / art. 138 Directiva), no el art. 196; conviene revisar la mención legal.",
+        "_dudas": "",
+        "archivo": "F-2026-0003.pdf"
+      },
+      "estado": "pagada",
+      "cobrado": 9600.0,
+      "movimientos": [
+        {
+          "fecha": "2026-11-22",
+          "ordenante": "KESSLER MASCHINENBAU GMBH",
+          "concepto": "PAGO FRA F-2026-0003",
+          "importe": 9600.0,
+          "usado": true
+        }
+      ],
+      "motivo": "",
+      "email": null,
+      "esperado": "pagada",
+      "acierto": true,
+      "errores_extraccion": []
+    },
+    {
+      "factura": {
+        "numero": "F-2026-0004",
+        "cliente": "Ferretería Industrial Ruiz S.L.",
+        "id_fiscal_cliente": "B33333333",
+        "fecha_emision": "2026-11-24",
+        "vencimiento": "2026-12-24",
+        "base": 620.0,
+        "iva": 130.2,
+        "total": 750.2,
+        "idioma": "es",
+        "dudas": "",
+        "observaciones": "",
+        "_dudas": "",
+        "archivo": "F-2026-0004.pdf"
+      },
+      "estado": "pagada",
+      "cobrado": 750.2,
+      "movimientos": [
+        {
+          "fecha": "2026-12-12",
+          "ordenante": "FERRETERÍA INDUSTRIAL RUIZ S.L.",
+          "concepto": "PAGO FRA F-2026-0004",
+          "importe": 750.2,
+          "usado": true
+        }
+      ],
+      "motivo": "",
+      "email": null,
+      "esperado": "pagada",
+      "acierto": true,
+      "errores_extraccion": []
+    },
+    {
+      "factura": {
+        "numero": "F-2026-0005",
+        "cliente": "Montajes Navarra S.L.",
+        "id_fiscal_cliente": "B44444444",
+        "fecha_emision": "2026-11-11",
+        "vencimiento": "2026-12-11",
+        "base": 3075.0,
+        "iva": 645.75,
+        "total": 3720.75,
+        "idioma": "es",
+        "dudas": "",
+        "observaciones": "",
+        "_dudas": "",
+        "archivo": "F-2026-0005.pdf"
+      },
+      "estado": "pagada",
+      "cobrado": 3720.75,
+      "movimientos": [
+        {
+          "fecha": "2026-12-09",
+          "ordenante": "MONTAJES NAVARRA S.L.",
+          "concepto": "PAGO FRA F-2026-0005",
+          "importe": 3720.75,
+          "usado": true
+        }
+      ],
+      "motivo": "",
+      "email": null,
+      "esperado": "pagada",
+      "acierto": true,
+      "errores_extraccion": []
+    },
+    {
+      "factura": {
+        "numero": "F-2026-0006",
+        "cliente": "Baumann Antriebstechnik GmbH",
+        "id_fiscal_cliente": "DE222222222",
+        "fecha_emision": "2026-10-30",
+        "vencimiento": "2026-11-29",
+        "base": 12400.0,
+        "iva": 0.0,
+        "total": 12400.0,
+        "idioma": "de",
+        "dudas": "",
+        "observaciones": "Factura con IVA 0 % por inversión del sujeto pasivo (Reverse Charge, art. 196 Directiva 2006/112/CE) a cliente alemán con NIF-IVA intracomunitario. Conviene verificar que el NIF-IVA DE222222222 figura como válido en VIES y declarar la operación en el modelo 349. Nota: la factura incluye 'Ersatzteile' (repuestos); si hubiera entrega de bienes, la mención aplicable sería la de entrega intracomunitaria exenta (art. 138 de la Directiva) en lugar del art. 196.",
+        "_dudas": "",
+        "archivo": "F-2026-0006.pdf"
+      },
+      "estado": "pagada",
+      "cobrado": 12400.0,
+      "movimientos": [
+        {
+          "fecha": "2026-11-27",
+          "ordenante": "BAUMANN ANTRIEBSTECHNIK GMBH",
+          "concepto": "PAGO FRA F-2026-0006",
+          "importe": 12400.0,
+          "usado": true
+        }
+      ],
+      "motivo": "",
+      "email": null,
+      "esperado": "pagada",
+      "acierto": true,
+      "errores_extraccion": []
+    },
+    {
+      "factura": {
+        "numero": "F-2026-0007",
+        "cliente": "Estructuras Levante S.L.",
+        "id_fiscal_cliente": "B55555555",
+        "fecha_emision": "2026-11-13",
+        "vencimiento": "2026-12-13",
+        "base": 2290.0,
+        "iva": 480.9,
+        "total": 2770.9,
+        "idioma": "es",
+        "dudas": "",
+        "observaciones": "",
+        "_dudas": "",
+        "archivo": "F-2026-0007.pdf"
+      },
+      "estado": "pagada",
+      "cobrado": 2770.9,
+      "movimientos": [
+        {
+          "fecha": "2026-12-11",
+          "ordenante": "ESTRUCTURAS LEVANTE S.L.",
+          "concepto": "PAGO FRA F-2026-0007",
+          "importe": 2770.9,
+          "usado": true
+        }
+      ],
+      "motivo": "",
+      "email": null,
+      "esperado": "pagada",
+      "acierto": true,
+      "errores_extraccion": []
+    },
+    {
+      "factura": {
+        "numero": "F-2026-0008",
+        "cliente": "Agro Mecánica Duero S.L.",
+        "id_fiscal_cliente": "B66666666",
+        "fecha_emision": "2026-11-16",
+        "vencimiento": "2026-12-16",
+        "base": 1340.0,
+        "iva": 281.4,
+        "total": 1621.4,
+        "idioma": "es",
+        "dudas": "",
+        "observaciones": "",
+        "_dudas": "",
+        "archivo": "F-2026-0008.pdf"
+      },
+      "estado": "pagada",
+      "cobrado": 1621.4,
+      "movimientos": [
+        {
+          "fecha": "2026-12-12",
+          "ordenante": "AGRO MECÁNICA DUERO S.L.",
+          "concepto": "PAGO FRA F-2026-0008",
+          "importe": 1621.4,
+          "usado": true
+        }
+      ],
+      "motivo": "",
+      "email": null,
+      "esperado": "pagada",
+      "acierto": true,
+      "errores_extraccion": []
+    },
+    {
+      "factura": {
+        "numero": "F-2026-0009",
+        "cliente": "Logística Centro S.A.",
+        "id_fiscal_cliente": "A77777777",
+        "fecha_emision": "2026-11-06",
+        "vencimiento": "2026-12-06",
+        "base": 5800.0,
+        "iva": 1218.0,
+        "total": 7018.0,
+        "idioma": "es",
+        "dudas": "",
+        "observaciones": "",
+        "_dudas": "",
+        "archivo": "F-2026-0009.pdf"
+      },
+      "estado": "pagada",
+      "cobrado": 7018.0,
+      "movimientos": [
+        {
+          "fecha": "2026-12-04",
+          "ordenante": "LOGÍSTICA CENTRO S.A.",
+          "concepto": "PAGO FRA F-2026-0009",
+          "importe": 7018.0,
+          "usado": true
+        }
+      ],
+      "motivo": "",
+      "email": null,
+      "esperado": "pagada",
+      "acierto": true,
+      "errores_extraccion": []
+    },
+    {
+      "factura": {
+        "numero": "F-2026-0010",
+        "cliente": "Weber Fördertechnik GmbH",
+        "id_fiscal_cliente": "DE333333333",
+        "fecha_emision": "2026-11-02",
+        "vencimiento": "2026-12-02",
+        "base": 7150.0,
+        "iva": 0.0,
+        "total": 7150.0,
+        "idioma": "de",
+        "dudas": "",
+        "observaciones": "Factura intracomunitaria con IVA 0 % por inversión del sujeto pasivo (Reverse Charge, art. 196 Directiva 2006/112/CE) a cliente alemán con NIF-IVA DE333333333. Conviene verificar que el NIF-IVA del cliente esté dado de alta en VIES e incluir la operación en el modelo 349. La prestación mezcla servicios (mantenimiento) y suministro de piezas: si las piezas se consideran entrega de bienes, la mención aplicable sería la de entrega intracomunitaria exenta (art. 138 Directiva / art. 25 LIVA) y no el art. 196.",
+        "_dudas": "",
+        "archivo": "F-2026-0010.pdf"
+      },
+      "estado": "pagada",
+      "cobrado": 7150.0,
+      "movimientos": [
+        {
+          "fecha": "2026-11-30",
+          "ordenante": "WEBER FÖRDERTECHNIK GMBH",
+          "concepto": "PAGO FRA F-2026-0010",
+          "importe": 7150.0,
+          "usado": true
+        }
+      ],
+      "motivo": "",
+      "email": null,
+      "esperado": "pagada",
+      "acierto": true,
+      "errores_extraccion": []
+    },
+    {
+      "factura": {
+        "numero": "F-2026-0011",
+        "cliente": "Talleres Cantábricos S.L.",
+        "id_fiscal_cliente": "B88888888",
+        "fecha_emision": "2026-11-19",
+        "vencimiento": "2026-12-19",
+        "base": 980.0,
+        "iva": 205.8,
+        "total": 1185.8,
+        "idioma": "es",
+        "dudas": "",
+        "observaciones": "",
+        "_dudas": "",
+        "archivo": "F-2026-0011.pdf"
+      },
+      "estado": "pagada",
+      "cobrado": 1185.8,
+      "movimientos": [
+        {
+          "fecha": "2026-12-12",
+          "ordenante": "TALLERES CANTÁBRICOS S.L.",
+          "concepto": "PAGO FRA F-2026-0011",
+          "importe": 1185.8,
+          "usado": true
+        }
+      ],
+      "motivo": "",
+      "email": null,
+      "esperado": "pagada",
+      "acierto": true,
+      "errores_extraccion": []
+    },
+    {
+      "factura": {
+        "numero": "F-2026-0012",
+        "cliente": "Grúas del Sur S.L.",
+        "id_fiscal_cliente": "B99999999",
+        "fecha_emision": "2026-11-08",
+        "vencimiento": "2026-12-08",
+        "base": 4460.0,
+        "iva": 936.6,
+        "total": 5396.6,
+        "idioma": "es",
+        "dudas": "",
+        "observaciones": "IVA general del 21 %; los importes cuadran (4.460,00 + 936,60 = 5.396,60). No figura la dirección del cliente, que es mención obligatoria en factura completa si el destinatario es empresario.",
+        "_dudas": "",
+        "archivo": "F-2026-0012.pdf"
+      },
+      "estado": "pagada",
+      "cobrado": 5396.6,
+      "movimientos": [
+        {
+          "fecha": "2026-12-06",
+          "ordenante": "GRÚAS DEL SUR S.L.",
+          "concepto": "PAGO FRA F-2026-0012",
+          "importe": 5396.6,
+          "usado": true
+        }
+      ],
+      "motivo": "",
+      "email": null,
+      "esperado": "pagada",
+      "acierto": true,
+      "errores_extraccion": []
+    },
+    {
+      "factura": {
+        "numero": "F-2026-0013",
+        "cliente": "Mecanizados Rioja S.L.",
+        "id_fiscal_cliente": "B10101010",
+        "fecha_emision": "2026-11-14",
+        "vencimiento": "2026-12-14",
+        "base": 2730.0,
+        "iva": 573.3,
+        "total": 3303.3,
+        "idioma": "es",
+        "dudas": "",
+        "observaciones": "",
+        "_dudas": "",
+        "archivo": "F-2026-0013.pdf"
+      },
+      "estado": "pagada",
+      "cobrado": 3303.3,
+      "movimientos": [
+        {
+          "fecha": "2026-12-12",
+          "ordenante": "MECANIZADOS RIOJA S.L.",
+          "concepto": "PAGO FRA F-2026-0013",
+          "importe": 3303.3,
+          "usado": true
+        }
+      ],
+      "motivo": "",
+      "email": null,
+      "esperado": "pagada",
+      "acierto": true,
+      "errores_extraccion": []
+    },
+    {
+      "factura": {
+        "numero": "F-2026-0014",
+        "cliente": "Schmidt Hydraulik GmbH",
+        "id_fiscal_cliente": "DE444444444",
+        "fecha_emision": "2026-11-10",
+        "vencimiento": "2026-12-10",
+        "base": 3390.0,
+        "iva": 0.0,
+        "total": 3390.0,
+        "idioma": "de",
+        "dudas": "",
+        "observaciones": "Factura intracomunitaria con IVA 0 % por inversión del sujeto pasivo (Reverse Charge, art. 196 Directiva IVA). Cliente alemán con NIF-IVA DE444444444; conviene verificar su alta en VIES e incluir la operación en el modelo 349. La factura no menciona expresamente el art. 25 LIVA, que exige la normativa española para la exención de entregas intracomunitarias. La descripción mezcla servicios (mantenimiento) y bienes (repuestos).",
+        "_dudas": "",
+        "archivo": "F-2026-0014.pdf"
+      },
+      "estado": "pagada",
+      "cobrado": 3390.0,
+      "movimientos": [
+        {
+          "fecha": "2026-12-08",
+          "ordenante": "SCHMIDT HYDRAULIK GMBH",
+          "concepto": "PAGO FRA F-2026-0014",
+          "importe": 3390.0,
+          "usado": true
+        }
+      ],
+      "motivo": "",
+      "email": null,
+      "esperado": "pagada",
+      "acierto": true,
+      "errores_extraccion": []
+    },
+    {
+      "factura": {
+        "numero": "F-2026-0015",
+        "cliente": "Calderería Asturiana S.L.",
+        "id_fiscal_cliente": "B12121212",
+        "fecha_emision": "2026-10-31",
+        "vencimiento": "2026-11-30",
+        "base": 6100.0,
+        "iva": 1281.0,
+        "total": 7381.0,
+        "idioma": "es",
+        "dudas": "",
+        "observaciones": "",
+        "_dudas": "",
+        "archivo": "F-2026-0015.pdf"
+      },
+      "estado": "parcial",
+      "cobrado": 4428.6,
+      "movimientos": [
+        {
+          "fecha": "2026-11-28",
+          "ordenante": "CALDERERÍA ASTURIANA S.L.",
+          "concepto": "PAGO FRA F-2026-0015 A CUENTA",
+          "importe": 4428.6,
+          "usado": true
+        }
+      ],
+      "motivo": "Pendiente 2952.40 de 7381.00.",
+      "email": {
+        "asunto": "Factura F-2026-0015 – importe pendiente de 2.952,40 EUR",
+        "cuerpo": "Estimados señores de Calderería Asturiana S.L.:\n\nLes agradecemos el pago de 4.428,60 EUR recibido a cuenta de la factura F-2026-0015, por un importe total de 7.381,00 EUR.\n\nSegún nuestros registros, queda pendiente un saldo de 2.952,40 EUR. Les agradeceríamos que nos indicaran la fecha prevista para su abono o, si ya lo han realizado, que nos remitan el justificante para poder conciliarlo.\n\nSi detectan alguna discrepancia en el importe, no duden en comunicárnoslo y lo revisaremos de inmediato.\n\nMuchas gracias por su colaboración.\n\nUn cordial saludo,\n\nDepartamento de Administración\nTalleres Mecanor"
+      },
+      "esperado": "parcial",
+      "acierto": true,
+      "errores_extraccion": []
+    },
+    {
+      "factura": {
+        "numero": "F-2026-0016",
+        "cliente": "Vogel Industrieservice GmbH",
+        "id_fiscal_cliente": "DE555555555",
+        "fecha_emision": "2026-10-28",
+        "vencimiento": "2026-11-27",
+        "base": 8240.0,
+        "iva": 0.0,
+        "total": 8240.0,
+        "idioma": "de",
+        "dudas": "",
+        "observaciones": "Factura intracomunitaria sin IVA por inversión del sujeto pasivo (Reverse Charge, art. 196 Directiva 2006/112/CE). Conviene verificar que el NIF-IVA DE555555555 del cliente es válido en VIES e incluir la operación en el modelo 349. La factura incluye prestación de servicios (mantenimiento) junto con piezas de repuesto; revisar si la operación es solo un servicio o incluye entrega de bienes, por si procede otra mención de exención (art. 25 LIVA / art. 138 Directiva) para la parte de bienes.",
+        "_dudas": "",
+        "archivo": "F-2026-0016.pdf"
+      },
+      "estado": "revisar",
+      "cobrado": 8240.0,
+      "movimientos": [
+        {
+          "fecha": "2026-11-25",
+          "ordenante": "VOGEL INDUSTRIESERVICE GMBH",
+          "concepto": "RECHNUNG F-2062-0016",
+          "importe": 8240.0,
+          "usado": true
+        }
+      ],
+      "motivo": "Pago del importe exacto sin la referencia correcta (concepto: 'RECHNUNG F-2062-0016'). Confirmar antes de dar por cobrada.",
+      "email": null,
+      "esperado": "revisar",
+      "acierto": true,
+      "errores_extraccion": []
+    },
+    {
+      "factura": {
+        "numero": "F-2026-0017",
+        "cliente": "Instalaciones Turia S.L.",
+        "id_fiscal_cliente": "B13131313",
+        "fecha_emision": "2026-11-05",
+        "vencimiento": "2026-12-05",
+        "base": 1575.0,
+        "iva": 330.75,
+        "total": 1905.75,
+        "idioma": "es",
+        "dudas": "",
+        "observaciones": "",
+        "_dudas": "",
+        "archivo": "F-2026-0017.pdf"
+      },
+      "estado": "duplicado",
+      "cobrado": 3811.5,
+      "movimientos": [
+        {
+          "fecha": "2026-12-03",
+          "ordenante": "INSTALACIONES TURIA S.L.",
+          "concepto": "TRANSF F-2026-0017",
+          "importe": 1905.75,
+          "usado": true
+        },
+        {
+          "fecha": "2026-12-04",
+          "ordenante": "INSTALACIONES TURIA S.L.",
+          "concepto": "TRANSF F-2026-0017",
+          "importe": 1905.75,
+          "usado": true
+        }
+      ],
+      "motivo": "Cobrado 3811.50 sobre 1905.75: hay que devolver 1905.75.",
+      "email": {
+        "asunto": "Pago duplicado de la factura F-2026-0017 – Devolución de 1.905,75 EUR",
+        "cuerpo": "Estimados señores de Instalaciones Turia S.L.:\n\nAl revisar nuestras cuentas hemos detectado que la factura F-2026-0017, por importe de 1.905,75 EUR, se ha abonado dos veces.\n\nQueremos devolverles el importe duplicado de 1.905,75 EUR lo antes posible. Para ello, les rogamos que nos indiquen el número de cuenta (IBAN) y el titular donde desean recibir la transferencia.\n\nEn cuanto dispongamos de estos datos, tramitaremos la devolución y les enviaremos el justificante.\n\nGracias por su confianza y disculpen las molestias.\n\nUn cordial saludo,\n\nDepartamento de Administración\nTalleres Mecanor"
+      },
+      "esperado": "duplicado",
+      "acierto": true,
+      "errores_extraccion": []
+    },
+    {
+      "factura": {
+        "numero": "F-2026-0018",
+        "cliente": "Neumann Stahlbau GmbH",
+        "id_fiscal_cliente": "DE666666666",
+        "fecha_emision": "2026-10-23",
+        "vencimiento": "2026-11-22",
+        "base": 10980.0,
+        "iva": 0.0,
+        "total": 10980.0,
+        "idioma": "de",
+        "dudas": "",
+        "observaciones": "Factura con IVA 0 % por inversión del sujeto pasivo (Reverse Charge, art. 196 Directiva 2006/112/CE) a cliente alemán con NIF-IVA DE666666666. Conviene verificar el NIF-IVA del cliente en VIES y declarar la operación en el modelo 349 como prestación intracomunitaria. La factura incluye también recambios (Ersatzteile): si se trata de entregas de bienes con transporte a Alemania, la mención aplicable sería la de entrega intracomunitaria exenta (art. 138 Directiva / art. 25 LIVA), no el art. 196.",
+        "_dudas": "",
+        "archivo": "F-2026-0018.pdf"
+      },
+      "estado": "vencida",
+      "cobrado": 0,
+      "movimientos": [],
+      "motivo": "Vencida hace 22 días, sin cobro.",
+      "email": {
+        "asunto": "Zahlungserinnerung: Rechnung F-2026-0018",
+        "cuerpo": "Sehr geehrte Damen und Herren,\n\nwir möchten Sie freundlich darauf hinweisen, dass die Rechnung F-2026-0018 über 10.980,00 EUR am 22.11.2026 fällig war. Bis heute konnten wir leider keinen Zahlungseingang feststellen.\n\nWir bitten Sie, die Zahlung zeitnah zu veranlassen. Sollte die Überweisung bereits erfolgt sein, senden Sie uns bitte kurz den Zahlungsnachweis, damit wir den Vorgang zuordnen können. Falls es Rückfragen zur Rechnung gibt, stehen wir Ihnen gerne zur Verfügung.\n\nVielen Dank für Ihre Unterstützung und die gute Zusammenarbeit.\n\nMit freundlichen Grüßen\n\nDepartamento de Administración\nTalleres Mecanor"
+      },
+      "esperado": "vencida",
+      "acierto": true,
+      "errores_extraccion": []
+    },
+    {
+      "factura": {
+        "numero": "F-2026-0019",
+        "cliente": "Suministros Mancha S.L.",
+        "id_fiscal_cliente": "B14141414",
+        "fecha_emision": "2026-10-14",
+        "vencimiento": "2026-11-13",
+        "base": 2150.0,
+        "iva": 451.5,
+        "total": 2601.5,
+        "idioma": "es",
+        "dudas": "",
+        "observaciones": "",
+        "_dudas": "",
+        "archivo": "F-2026-0019.pdf"
+      },
+      "estado": "vencida",
+      "cobrado": 0,
+      "movimientos": [],
+      "motivo": "Vencida hace 31 días, sin cobro.",
+      "email": {
+        "asunto": "Recordatorio de pago: factura F-2026-0019",
+        "cuerpo": "Estimados señores de Suministros Mancha S.L.:\n\nLes escribimos para recordarles que la factura F-2026-0019, por importe de 2.601,50 EUR, venció el pasado 13 de noviembre de 2026 y, a fecha de hoy, no nos consta su pago.\n\nLes agradeceríamos que revisaran su situación y procedieran al abono a la mayor brevedad. Si ya lo han realizado, les rogamos que nos envíen el justificante para poder conciliarlo. Y si necesitan una copia de la factura o hay alguna incidencia, no duden en decírnoslo.\n\nMuchas gracias por su atención.\n\nUn cordial saludo,\n\nDepartamento de Administración\nTalleres Mecanor"
+      },
+      "esperado": "vencida",
+      "acierto": true,
+      "errores_extraccion": []
+    },
+    {
+      "factura": {
+        "numero": "F-2026-0020",
+        "cliente": "Prensas Aragón S.L.",
+        "id_fiscal_cliente": "B15151515",
+        "fecha_emision": "2026-12-02",
+        "vencimiento": "2027-01-01",
+        "base": 3600.0,
+        "iva": 756.0,
+        "total": 4356.0,
+        "idioma": "es",
+        "dudas": "",
+        "observaciones": "",
+        "_dudas": "",
+        "archivo": "F-2026-0020.pdf"
+      },
+      "estado": "no_vencida",
+      "cobrado": 0,
+      "movimientos": [],
+      "motivo": "Vence el 2027-01-01.",
+      "email": null,
+      "esperado": "no_vencida",
+      "acierto": true,
+      "errores_extraccion": []
+    }
+  ]
+}
